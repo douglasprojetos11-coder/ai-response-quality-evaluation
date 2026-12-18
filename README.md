@@ -16,48 +16,28 @@ Evaluation Framework
 
 The evaluation framework covers five dimensions:
 
-Dimension
-
-Evaluation Focus
-
-Grounding
-
-Are personal claims supported by the provided context?
-
-Integration
-
-Is personalization natural, relevant, and appropriately incorporated?
-
-Helpfulness
-
-Does the response effectively address the user's actual request?
-
-Accuracy
-
-Does the response avoid factual errors, hallucinations, and unsupported inferences?
-
-Communication Quality
-
-Is the response clear, concise, coherent, and easy to use?
+| Dimension | Evaluation Focus |
+|---|---|
+| Grounding | Are personal claims supported by the provided context? |
+| Integration | Is personalization natural, relevant, and appropriately incorporated? |
+| Helpfulness | Does the response effectively address the user's actual request? |
+| Accuracy | Does the response avoid factual errors, hallucinations, and unsupported inferences? |
+| Communication Quality | Is the response clear, concise, coherent, and easy to use? |
 
 Evaluation Methodology
 
 Each evaluation case will follow a structured workflow:
 
-Define the scenario: Create a fictional user profile and relevant background information.
-
-Design the prompt: Develop a realistic conversational request that tests the model's use of context.
-
-Compare responses: Examine two alternative AI-generated responses.
-
-Identify quality issues: Review grounding, integration, accuracy, and helpfulness.
-
-Rank the responses: Select the stronger response using explicit evaluation criteria.
-
-Document the rationale: Explain the ranking with specific evidence from the conversation.
+1. Define the scenario: Create a fictional user profile and relevant background information.
+2. Design the prompt: Develop a realistic conversational request that tests the model's use of context.
+3. Compare responses: Examine two alternative AI-generated responses.
+4. Identify quality issues: Review grounding, integration, accuracy, and helpfulness.
+5. Rank the responses: Select the stronger response using explicit evaluation criteria.
+6. Document the rationale: Explain the ranking with specific evidence from the conversation.
 
 Planned Repository Structure
 
+```text
 ai-response-quality-evaluation/
 │
 ├── README.md
@@ -71,24 +51,19 @@ ai-response-quality-evaluation/
 │
 └── src/
     └── evaluation_utils.py
+```
 
 The files listed above represent the planned structure and will be added as the project develops.
 
 Tools and Skills
 
-AI response evaluation
-
-Prompt engineering
-
-Conversational AI analysis
-
-Evidence-based quality assessment
-
-Side-by-side response ranking
-
-Python for evaluation support and automation
-
-Structured technical documentation
+- AI response evaluation
+- Prompt engineering
+- Conversational AI analysis
+- Evidence-based quality assessment
+- Side-by-side response ranking
+- Python for evaluation support and automation
+- Structured technical documentation
 
 Privacy and Data Integrity
 
@@ -104,4 +79,4 @@ Douglas Willer
 
 Data Science | Artificial Intelligence | Python | AI Quality Evaluation
 
-GitHub Profile
+[GitHub Profile](https://github.com/douglasprojetos11-coder)
